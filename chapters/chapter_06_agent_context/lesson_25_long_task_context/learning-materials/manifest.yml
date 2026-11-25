@@ -1,0 +1,33 @@
+id: lesson-25-learning-materials
+lesson_number: 25
+course_track: formal
+status: review
+source:
+  repository: https://github.com/shanggqm/compass
+  feature: mai-specs/983-lesson-25-long-task-context
+  path: mai-specs/983-lesson-25-long-task-context/learning-materials
+  commit: 02e820b586c590ab77f04d984ad1f6573b757621
+  tag: compass/L25-complete
+  role: derived-distribution-copy
+deliverables:
+  - path: CODE_DESIGN.md
+    bytes: 37401
+    sha256: 97daece62c49aa2b3c9018771e9c86f4aec8550157f68362c88a81720289ddef
+  - path: PRD.md
+    bytes: 36311
+    sha256: 693833982ff1676a9e50fa9ee998eb7c532c62836bb907994d0b09f7d09ec404
+  - path: PROMPT_DESIGN.html
+    bytes: 130936
+    sha256: 6ce44cacd5c36b03b27a9cd4d42f21f22f2e0e38e91833ccb815800101438cad
+  - path: PROMPT_DESIGN.md
+    bytes: 19619
+    sha256: 8256bb63b2da0efc03634647425cbb6509eb57c98246ecc6a450df3bf58039d4
+  - path: README.md
+    bytes: 443
+    sha256: cbc457d7815c96aefbf355c56038570ba41f2214d8d9c45d1ca5b81867b9a0b7
+  - path: TECH_DESIGN.html
+    bytes: 634288
+    sha256: 569775b0964503d612449af3224830116461a61b56cf31f93fb86a8856b7fb67
+  - path: TECH_DESIGN.md
+    bytes: 76166
+    sha256: 27663649793f05fa4b8fb106e9e37bcc179b6321966e0862e67f20a6cf135af6

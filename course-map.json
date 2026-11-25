@@ -325,9 +325,16 @@
         },
         {
           "number": 25,
-          "title": "长任务上下文治理：让数小时运行和多 Agent 协作不丢目标、不重做、不漂移",
+          "title": "超长任务的 Goal 驱动与 SubAgent 协同——当任务比上下文窗口更长",
           "path": "chapters/chapter_06_agent_context/lesson_25_long_task_context",
-          "assets": []
+          "assets": [
+            {
+              "id": "lesson-25-learning-materials",
+              "title": "第 25 课长任务上下文治理学习资料",
+              "path": "chapters/chapter_06_agent_context/lesson_25_long_task_context/learning-materials",
+              "status": "review"
+            }
+          ]
         },
         {
           "number": 26,
