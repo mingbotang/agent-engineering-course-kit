@@ -37,6 +37,12 @@ npm start
 | 09 | [Agent 评测与受控进化篇：用科学的评测方法论驱动持续有效进化](chapters/chapter_09_evaluation_and_evolution/README.md) | 36–40 |
 | 10 | [完结篇：面向未来的 Agent 工程判断](chapters/chapter_10_future_and_capstone/README.md) | 41–43 |
 
+## 直播课配套
+
+| 编号 | 主题 | 配套交付物 |
+|---|---|---|
+| 02 | [开营直播：以 JEV 为代表的 SystemOne 决策 AI 的前世今生](live/lesson_02_systemone_decision_ai/README.md) | [JEV Playground 与配套站点](live/lesson_02_systemone_decision_ai/jev-playground/README.md) |
+
 ## 目录与维护
 
 ```text

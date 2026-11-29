@@ -474,5 +474,20 @@
         }
       ]
     }
+  ],
+  "live": [
+    {
+      "number": 2,
+      "title": "开营直播：以 JEV 为代表的 SystemOne 决策 AI 的前世今生",
+      "path": "live/lesson_02_systemone_decision_ai",
+      "assets": [
+        {
+          "id": "live-02-jev-playground",
+          "title": "JEV Playground 与决策 AI 配套站点",
+          "path": "live/lesson_02_systemone_decision_ai/jev-playground",
+          "status": "review"
+        }
+      ]
+    }
   ]
 }

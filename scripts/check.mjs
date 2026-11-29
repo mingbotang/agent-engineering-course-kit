@@ -29,4 +29,21 @@ for(const chapter of map.chapters){
 }
 const numbers=[...lessonNumbers].sort((a,b)=>a-b);
 assert.deepEqual(numbers,Array.from({length:numbers.length},(_,i)=>i+1),'Lesson numbering must be continuous');
-console.log(`${map.chapters.length} chapters / ${numbers.length} lessons / ${assetIds.size} assets: navigation valid`);
+const liveLessons=Array.isArray(map.live)?map.live:[];
+const liveNumbers=new Set();
+if(liveLessons.length){
+ checkPath('live/README.md');
+ for(const lesson of liveLessons){
+  assert.ok(!liveNumbers.has(lesson.number),'Duplicate live lesson: '+lesson.number);
+  liveNumbers.add(lesson.number);
+  assert.ok(lesson.path.startsWith('live/'),'Live lesson outside live/');
+  checkPath(lesson.path+'/README.md');
+  for(const asset of lesson.assets){
+   assert.ok(!assetIds.has(asset.id),'Duplicate asset: '+asset.id);
+   assetIds.add(asset.id);
+   assert.ok(asset.path.startsWith(lesson.path+'/'),'Asset outside live lesson');
+   checkPath(asset.path+'/README.md');checkPath(asset.path+'/manifest.yml');
+  }
+ }
+}
+console.log(`${map.chapters.length} chapters / ${numbers.length} lessons / ${liveLessons.length} live / ${assetIds.size} assets: navigation valid`);
