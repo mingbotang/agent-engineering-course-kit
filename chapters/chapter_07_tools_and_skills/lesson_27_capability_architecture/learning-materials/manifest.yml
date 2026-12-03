@@ -1,0 +1,45 @@
+id: lesson-27-learning-materials
+lesson_number: 27
+course_track: formal
+status: review
+source:
+  repository: https://github.com/shanggqm/compass
+  feature: mai-specs/970-lesson-27-tool-diagnosis-dynamic-assembly
+  path: mai-specs/970-lesson-27-tool-diagnosis-dynamic-assembly
+  commit: f31263edb9ef83a600be9d6954e26304db354fda
+  tag: lesson-27-checkpoint-20261128
+  role: derived-distribution-copy
+deliverables:
+  - path: CODE_DESIGN.html
+    bytes: 473090
+    sha256: 6cd01b6b9d97036d4cbdf0793dc3fd85cd486119a5f0c7e74cdbf1cfe151feb0
+  - path: CODE_DESIGN.md
+    bytes: 55147
+    sha256: f25e40d30216876321cc57e3dbe05bdaf23059110abbeb837415431021214162
+  - path: PRD.md
+    bytes: 75462
+    sha256: ad3073c4905a0e2541ad74ea6d4307cfd0bb4b51debf1538b9c9fb8a2a2ff685
+  - path: README.md
+    bytes: 592
+    sha256: 62e595b4742dba5028f1e062199f69d0eb88c5bc2c17c446bf2c96ce23574af0
+  - path: SHARED_SANDBOX.md
+    bytes: 4283
+    sha256: 41cd1d9636b346eb7dc131721ba37f4f7267fe34c2cba9549ed4749d895e7224
+  - path: TECH_DESIGN.html
+    bytes: 3944981
+    sha256: 855bd9c8dad1c8a4ccfb8e8dc17fc089efda1107f14e0dce3fd0a24193df80a8
+  - path: TECH_DESIGN.md
+    bytes: 66645
+    sha256: 066825a66735ec05b1a091035606e35d84c5519328bb4d62cb1b825b195cefcf
+  - path: TOOL_CONTRACTS.html
+    bytes: 1211682
+    sha256: ea31ae06519cfaff6c0c666a21195d3861ae09ea38d4f1da52fb61eee35b9353
+  - path: TOOL_CONTRACTS.md
+    bytes: 121401
+    sha256: bd663cfc3c37ee192e7631f09515a72864f4d7cb8e4a8e3373f2f7735e8a37af
+  - path: TOOL_DIAGNOSIS_REPORT.md
+    bytes: 24825
+    sha256: a3637d7892e4129265661836bd691c52e3b78c8d532574b29022b6d03416452d
+  - path: visuals/ARCHITECTURE_CONCLUSION.png
+    bytes: 1551731
+    sha256: fd7c69fed10464f50411d46cec8028a1e64f63376ba27c54746f5a48c441cada

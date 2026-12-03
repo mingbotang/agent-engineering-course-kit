@@ -1,5 +1,5 @@
-# 第 29 课｜从 Tool Call 到 Action Runtime：把高风险行动收进受控执行闭环
+# 第 29 课｜DataAgent 场景 Skill（上）——渐进式加载体系与无脚本核心 Skill 落地调优
 
 [返回篇章](../README.md) · [全课导航](../../../README.md)
 
-配套内容将随课程进度补充。
+[学习资料与离线技术方案](learning-materials/README.md)

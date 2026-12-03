@@ -1,0 +1,36 @@
+id: lesson-26-learning-materials
+lesson_number: 26
+course_track: formal
+status: review
+source:
+  repository: https://github.com/shanggqm/compass
+  feature: mai-specs/971-lesson-26-context-ops
+  path: mai-specs/971-lesson-26-context-ops
+  commit: 5180841a9a73aea88c94a6f6635b3e40d6016b1b
+  tag: lesson-26-checkpoint-20261126
+  role: derived-distribution-copy
+deliverables:
+  - path: CODE_DESIGN.md
+    bytes: 20302
+    sha256: 7a1f6434720470cebba24825644776f4649b7e887110ae3793414bb6cdd95bee
+  - path: PRD.md
+    bytes: 32560
+    sha256: a5aeae33b6e6d9809b9e6c7e2f202bd7c901f041523571edba862331a9ac9c91
+  - path: README.md
+    bytes: 358
+    sha256: 0a9818c8295657590db7b831fc28578686bfbb7411123cf3eb8a8490935dda26
+  - path: TECH_DESIGN.html
+    bytes: 564874
+    sha256: 50e4ae29d7b9fc483d502f204917a0501af189b6d4d6a000fbe8fbbdc9eda874
+  - path: TECH_DESIGN.md
+    bytes: 33786
+    sha256: 1921abb826619a56a47c2defe85b7171db79b1c9aabc67d2558a3dcd12ffcaa0
+  - path: visuals/compass-context-security-mechanisms.png
+    bytes: 1745666
+    sha256: 301daa8b2be32c536579ac4708d6c06e4f185ead42b4fe78bd10ed2130ae236b
+  - path: visuals/compass-contextops-observability-views.png
+    bytes: 1754513
+    sha256: d1fdc872a6084f8ffc6af8f5c23135aeaa4f8850f10d15ac46de29cde275b951
+  - path: visuals/compass-contextops-tech-selection.png
+    bytes: 1691109
+    sha256: 06e88d2dabc38c23077f59b0a84d8792f289e720f9b60393589581ec227e91b0

@@ -1,0 +1,39 @@
+id: lesson-29-learning-materials
+lesson_number: 29
+course_track: formal
+status: review
+source:
+  repository: https://github.com/shanggqm/compass
+  feature: mai-specs/967-lesson-29-skill-loader-attribution-skill
+  path: mai-specs/967-lesson-29-skill-loader-attribution-skill
+  commit: e3d9f56b5ec50d98e5b8665bfcfa64331dd3fec1
+  tag: lesson-29-checkpoint-20261201
+  role: derived-distribution-copy
+deliverables:
+  - path: CODE_DESIGN.md
+    bytes: 28410
+    sha256: ba6ef8f8033cf266da33e68303ea00eca7df091285cf99e2b442351d1b75c03e
+  - path: PRD.md
+    bytes: 58460
+    sha256: a5645f41558c62fe4cc468308319ac9fe89a911640641cebf90274beec8eea53
+  - path: README.md
+    bytes: 594
+    sha256: 940f08de20716f9831b2126bc484f97733aaf82f138c538060592930d90324f6
+  - path: SKILL_BENCHMARK_REPORT.html
+    bytes: 49213
+    sha256: f3d618889c39c684408e4465ed14910d06c834ec3acf26599a2dca4f04b9ffa6
+  - path: SKILL_BENCHMARK_REPORT.md
+    bytes: 6642
+    sha256: 17f2c5959fcbf568f03700afe1e15839c29cf6d0e09ee0f058909c4329e112c8
+  - path: SKILL_SOP_AND_TUNING.html
+    bytes: 138105
+    sha256: 2892499f75f3211cf1c7e657f70b87e8bed330ecf9f101a2f73ff9ee616d216c
+  - path: SKILL_SOP_AND_TUNING.md
+    bytes: 34009
+    sha256: f4bfe96163167ce7fea164c4391038cd478d49770600cee3c72cfd77f58d247d
+  - path: TECH_DESIGN.html
+    bytes: 520767
+    sha256: 07e18e05966553dbde34e90cc4480843db52a08f2d14dea9987b1ee14439e8b4
+  - path: TECH_DESIGN.md
+    bytes: 38259
+    sha256: f66e1293dea0a2c42c4c291f68628b50af739cd64308b64ace23cba834e02e65

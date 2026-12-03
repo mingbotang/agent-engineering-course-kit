@@ -185,6 +185,14 @@
       "number": 5,
       "title": "Agent Harness 与 Agent Runtime 架构选型篇：设计自主 + Workflow 的企业级混合系统",
       "path": "chapters/chapter_05_agent_runtime",
+      "assignments": [
+        {
+          "id": "chapter-05-compass-runtime-stability-assignment",
+          "title": "诊断并改进 Compass Agent Runtime 稳定性",
+          "path": "chapters/chapter_05_agent_runtime/assignment",
+          "status": "review"
+        }
+      ],
       "lessons": [
         {
           "number": 15,
@@ -270,6 +278,14 @@
       "number": 6,
       "title": "Agent Context 架构选型与治理篇：为每一步决策构建最小充分、可信可控的上下文",
       "path": "chapters/chapter_06_agent_context",
+      "assignments": [
+        {
+          "id": "chapter-06-compass-context-optimization-assignment",
+          "title": "诊断并优化 Compass Context Engineering 效果",
+          "path": "chapters/chapter_06_agent_context/assignment",
+          "status": "review"
+        }
+      ],
       "lessons": [
         {
           "number": 21,
@@ -338,9 +354,16 @@
         },
         {
           "number": 26,
-          "title": "Context Security 与 ContextOps：让上下文策略可审计、可回放、可回归",
+          "title": "ContextOps——上下文可观测、安全治理、效果评测与持续优化",
           "path": "chapters/chapter_06_agent_context/lesson_26_context_security",
-          "assets": []
+          "assets": [
+            {
+              "id": "lesson-26-learning-materials",
+              "title": "第 26 课学习资料",
+              "path": "chapters/chapter_06_agent_context/lesson_26_context_security/learning-materials",
+              "status": "review"
+            }
+          ]
         }
       ]
     },
@@ -348,30 +371,66 @@
       "number": 7,
       "title": "Agent 工具 / 技能治理篇：让 Agent 安全、可靠、高效地连接真实世界",
       "path": "chapters/chapter_07_tools_and_skills",
+      "assignments": [
+        {
+          "id": "chapter-07-compass-custom-skill-assignment",
+          "title": "为 Compass 独立开发一个业务 Skill 并完成评测",
+          "path": "chapters/chapter_07_tools_and_skills/assignment",
+          "status": "review"
+        }
+      ],
       "lessons": [
         {
           "number": 27,
-          "title": "从 Function Call 到 Capability Architecture：一项能力应该以什么形态存在？",
+          "title": "内建工具体系诊断与场景化动态组装——治理工具粒度、边界与误选",
           "path": "chapters/chapter_07_tools_and_skills/lesson_27_capability_architecture",
-          "assets": []
+          "assets": [
+            {
+              "id": "lesson-27-learning-materials",
+              "title": "第 27 课学习资料",
+              "path": "chapters/chapter_07_tools_and_skills/lesson_27_capability_architecture/learning-materials",
+              "status": "review"
+            }
+          ]
         },
         {
           "number": 28,
-          "title": "Tool Contract 与动态工具供给：让 Agent 选对、传对并读懂结果",
+          "title": "自定义插件与插件市场——打通工具接入、校验、测试、准入与装载",
           "path": "chapters/chapter_07_tools_and_skills/lesson_28_tool_contract",
-          "assets": []
+          "assets": [
+            {
+              "id": "lesson-28-learning-materials",
+              "title": "第 28 课学习资料",
+              "path": "chapters/chapter_07_tools_and_skills/lesson_28_tool_contract/learning-materials",
+              "status": "review"
+            }
+          ]
         },
         {
           "number": 29,
-          "title": "从 Tool Call 到 Action Runtime：把高风险行动收进受控执行闭环",
+          "title": "DataAgent 场景 Skill（上）——渐进式加载体系与无脚本核心 Skill 落地调优",
           "path": "chapters/chapter_07_tools_and_skills/lesson_29_action_runtime",
-          "assets": []
+          "assets": [
+            {
+              "id": "lesson-29-learning-materials",
+              "title": "第 29 课学习资料",
+              "path": "chapters/chapter_07_tools_and_skills/lesson_29_action_runtime/learning-materials",
+              "status": "review"
+            }
+          ]
         },
         {
           "number": 30,
-          "title": "Skill Engineering：把一次成功的经营分析固化为领域能力",
+          "title": "DataAgent 场景 Skill（下）——脚本协同、文件自进化与高管看板报告构建",
           "path": "chapters/chapter_07_tools_and_skills/lesson_30_skill_engineering",
-          "assets": []
+          "assets": [
+            {
+              "id": "lesson-30-learning-materials",
+              "title": "第 30 课学习资料",
+              "path": "chapters/chapter_07_tools_and_skills/lesson_30_skill_engineering/learning-materials",
+              "status": "review"
+            }
+          ]
         },
         {
           "number": 31,

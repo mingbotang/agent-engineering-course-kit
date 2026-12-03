@@ -2,6 +2,8 @@
 
 [返回课程配套入口](../../README.md)
 
+篇章作业：[诊断并改进 Compass Agent Runtime 稳定性](assignment/README.md)。基于 Compass `lesson-23-checkpoint-20261122` 基线，使用 `my-ai-infra` SDD 流程排查运行不稳定与常见错误原因、落地改进并完成评测集前后对比，通过个人 Fork 仓库的 GitHub Pages 提交可访问 URL。
+
 | 课次 | 主题 | 配套内容 |
 |---|---|---|
 | 15 | [从 LLM Runtime 到 Agent Runtime：搭建 Agent 执行内核](lesson_15_agent_runtime_selection/README.md) | [学习资料](lesson_15_agent_runtime_selection/learning-materials/README.md) |

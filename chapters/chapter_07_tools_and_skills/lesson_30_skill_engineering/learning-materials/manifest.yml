@@ -1,0 +1,27 @@
+id: lesson-30-learning-materials
+lesson_number: 30
+course_track: formal
+status: review
+source:
+  repository: https://github.com/shanggqm/compass
+  feature: mai-specs/966-lesson-30-self-evolving-dashboard-skill
+  path: mai-specs/966-lesson-30-self-evolving-dashboard-skill
+  commit: 49f4cd4bbc639327ecf3d9f9c778fc98d9f76484
+  tag: lesson-30-checkpoint-20261202
+  role: derived-distribution-copy
+deliverables:
+  - path: PRD.md
+    bytes: 43488
+    sha256: e6caeef99c05cad13c9d38c0b6f556f11623c43e41b7a18ce5c16db7038f4835
+  - path: README.md
+    bytes: 380
+    sha256: b5af223c20581481cc1a355858af446ba8fef071ccf5ecaebeccf1205c761b7e
+  - path: TECH_DESIGN.html
+    bytes: 44103
+    sha256: 6a7d5ebee3a6e1bed788e35de78fc73ac3251cf16e6f53d5088270cd32328817
+  - path: TECH_DESIGN.md
+    bytes: 36264
+    sha256: e2c8ef645cdb868d1e3fdb4135da00c6d49f094ca02fdce8e71804067f47890d
+  - path: visuals/dashboard-skill-architecture-selection.png
+    bytes: 1840985
+    sha256: dff9ad172ada01c684c84596adb4f849d2b4b81bc998151bdb48689d28c6b5b9

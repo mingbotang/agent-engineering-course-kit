@@ -1,5 +1,5 @@
-# 第 27 课｜从 Function Call 到 Capability Architecture：一项能力应该以什么形态存在？
+# 第 27 课｜内建工具体系诊断与场景化动态组装——治理工具粒度、边界与误选
 
 [返回篇章](../README.md) · [全课导航](../../../README.md)
 
-配套内容将随课程进度补充。
+[学习资料与离线技术方案](learning-materials/README.md)

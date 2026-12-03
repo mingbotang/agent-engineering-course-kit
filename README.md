@@ -22,7 +22,11 @@ npm start
 
 ## 按篇章查找
 
-第二篇作业：[用 my-ai-infra SDD 为 DSH 开发一个插件](chapters/chapter_02_ai_coding/assignment/README.md)。
+篇章作业：
+- 第二篇：[用 my-ai-infra SDD 为 DSH 开发一个插件](chapters/chapter_02_ai_coding/assignment/README.md)
+- 第五篇：[诊断并改进 Compass Agent Runtime 稳定性](chapters/chapter_05_agent_runtime/assignment/README.md)（基线：`lesson-23-checkpoint-20261122`）
+- 第六篇：[诊断并优化 Compass Context Engineering 效果](chapters/chapter_06_agent_context/assignment/README.md)（基线：`lesson-26-checkpoint-20261126`）
+- 第七篇：[为 Compass 独立开发一个业务 Skill 并完成评测](chapters/chapter_07_tools_and_skills/assignment/README.md)（基线：`lesson-30-checkpoint-20261202`）
 
 | 篇章 | 主题 | 课次 |
 |---|---|---|

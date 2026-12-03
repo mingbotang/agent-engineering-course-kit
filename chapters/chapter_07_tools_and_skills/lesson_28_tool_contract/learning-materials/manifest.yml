@@ -1,0 +1,27 @@
+id: lesson-28-learning-materials
+lesson_number: 28
+course_track: formal
+status: review
+source:
+  repository: https://github.com/shanggqm/compass
+  feature: mai-specs/969-lesson-28-custom-plugins-marketplace
+  path: mai-specs/969-lesson-28-custom-plugins-marketplace
+  commit: ab2e238113a7250fa5bbb12284eaefe0d6e56909
+  tag: lesson-28-checkpoint-20261129
+  role: derived-distribution-copy
+deliverables:
+  - path: CODE_DESIGN.md
+    bytes: 22996
+    sha256: f9bc5a66b18547343ead26efe3c341b1351a9a26b32278b6dbe4dfa61efe517d
+  - path: PRD.md
+    bytes: 36811
+    sha256: d6aee5be7793c5dc0174b8e16649b642e27a9ddd4e0c8ed9616b8c18eecbe588
+  - path: README.md
+    bytes: 394
+    sha256: d03bc410cb89aa5b88780aae6b57f5a3d1779118ce0f02c310e509bb7972ba91
+  - path: TECH_DESIGN.html
+    bytes: 410758
+    sha256: 08608ad677fdf36dac42bc3fa53384be2c5a879e75f65213126d220960aaca11
+  - path: TECH_DESIGN.md
+    bytes: 29399
+    sha256: 0b3c817ee19c350522495333fd7c95e84f6dc87f0cef4f2a40720a43a60ab9a1
