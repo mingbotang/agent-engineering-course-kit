@@ -2,9 +2,16 @@
 
 《企业级Agent工程架构实战营》的公开课程配套项目，按篇章和课次管理示例代码、工具、Skill、模板与学习资料。
 
-在线使用：[Agent Architecture Composer](https://shanggqm.github.io/agent-engineering-course-kit/agent-architecture-composer/)。
+## 后续课件与资料
+
+后续课件与配套资料统一迁移到 Compass，可通过以下两个入口查阅。
+
+- [在线浏览课件与资料（GitHub Pages）](https://shanggqm.github.io/compass/)
+- [查看完整课程规格文档（mai-specs）](https://github.com/shanggqm/compass/tree/main/mai-specs)
 
 ## 快速开始
+
+在线使用：[Agent Architecture Composer](https://shanggqm.github.io/agent-engineering-course-kit/agent-architecture-composer/)。
 
 需要 Node.js 20+、Python 3 和 Git；当前无需安装 npm 依赖。
 
